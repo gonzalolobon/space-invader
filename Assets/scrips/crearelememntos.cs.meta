@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 14f746ce5378a814b830ea75f90d40e2
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - enemigo: {fileID: 2739484291744250316, guid: 237195102924bae428343c08f369390c, type: 3}
+  - vida: {fileID: 4552403389921486374, guid: b7ec736496fc2fb469b8cdef33e6271a, type: 3}
+  - camara: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
